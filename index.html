@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currency Converter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>💱 Currency Converter</h1>
+
+    <div class="input-group">
+        <label>Amount</label>
+        <input type="number" id="amount" value="1" min="1">
+    </div>
+
+    <div class="currency-box">
+
+        <div class="currency">
+            <label>From</label>
+            <!-- create dropdown list -->
+            <select id="from">
+                <option value="USD">USD</option>
+                <option value="INR">INR</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+                <option value="JPY">JPY</option>
+                <option value="AUD">AUD</option>
+                <option value="CAD">CAD</option>
+            </select>
+        </div>
+
+        <button id="swap">⇄</button>
+
+        <div class="currency">
+            <label>To</label>
+            <select id="to">
+                <!-- used to exchange -->
+                <option value="INR">INR</option>
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+                <option value="JPY">JPY</option>
+                <option value="AUD">AUD</option>
+                <option value="CAD">CAD</option>
+            </select>
+        </div>
+
+    </div>
+
+    <button id="convert">Convert</button>
+
+    <!-- initially empty -->
+    <h2 id="result">Converted Amount</h2>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
